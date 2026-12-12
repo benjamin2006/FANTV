@@ -1,0 +1,102 @@
+{
+  "updated": "2026-12-12",
+  "description": "TVBox 影视配置（点播源 JSON）。填入客户端 设置-配置地址 后刷新。",
+  "tvbox_config": [
+    {
+      "name": "TV-Player 官方",
+      "url": "https://raw.githubusercontent.com/tv-player/TvBox/main/tvbox.json",
+      "tag": ["官方", "GitHub"],
+      "note": "官方示例配置"
+    },
+    {
+      "name": "TV-Player 镜像",
+      "url": "https://ghproxy.com/https://raw.githubusercontent.com/tv-player/TvBox/main/tvbox.json",
+      "tag": ["镜像"],
+      "note": "直连失败时用"
+    },
+    {
+      "name": "FongMi CatVodSpider 配置",
+      "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
+      "tag": ["官方", "FongMi"],
+      "note": "OK影视/FongMi 系"
+    },
+    {
+      "name": "Liu673cn Box",
+      "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "tag": ["GitHub", "大而全"],
+      "note": ""
+    },
+    {
+      "name": "GaoTian 0828",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0828.json",
+      "tag": ["GitHub", "FongMi"],
+      "note": ""
+    },
+    {
+      "name": "Dxawi tvbox",
+      "url": "https://dxawi.github.io/tvbox/tvbox.json",
+      "tag": ["GitHub Pages"],
+      "note": ""
+    },
+    {
+      "name": "Dxawi 0.json",
+      "url": "https://dxawi.github.io/0/0.json",
+      "tag": ["GitHub Pages"],
+      "note": ""
+    },
+    {
+      "name": "Xisohi Mao",
+      "url": "https://raw.githubusercontent.com/xisohi/mao/main/tvbox.json",
+      "tag": ["猫源"],
+      "note": ""
+    },
+    {
+      "name": "YuanHsing Meow",
+      "url": "https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/meow.json",
+      "tag": ["猫源"],
+      "note": ""
+    },
+    {
+      "name": "刚刚.live 猫源",
+      "url": "http://刚刚.live/猫",
+      "tag": ["猫源", "短链"],
+      "note": "社区分享"
+    },
+    {
+      "name": "巧技接口",
+      "url": "http://cdn.qiaoji8.com/tvbox.json",
+      "tag": ["社区"],
+      "note": "社区分享，易失效"
+    },
+    {
+      "name": "王小二",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "tag": ["社区"],
+      "note": "社区分享，易失效"
+    },
+    {
+      "name": "宝盒影视",
+      "url": "https://jihulab.com/ygbh1/box/-/raw/main/ys.json",
+      "tag": ["极狐"],
+      "note": ""
+    },
+    {
+      "name": "宝盒多仓",
+      "url": "https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json",
+      "tag": ["极狐", "多仓"],
+      "note": ""
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.top/tv",
+      "tag": ["社区"],
+      "note": "社区分享"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://tvbox.cainisi.cf",
+      "tag": ["社区"],
+      "note": "社区分享"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# TVBox 影视配置接口（纯链接，可直接复制）
+# 整理日期：2026-12-12
+# 用法：客户端 设置 → 配置地址 / 站点数据源 → 粘贴 → 刷新
+
+https://raw.githubusercontent.com/tv-player/TvBox/main/tvbox.json
+https://ghproxy.com/https://raw.githubusercontent.com/tv-player/TvBox/main/tvbox.json
+https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json
+https://raw.githubusercontent.com/liu673cn/box/main/m.json
+https://raw.githubusercontent.com/gaotianliuyun/gao/master/0828.json
+https://dxawi.github.io/tvbox/tvbox.json
+https://dxawi.github.io/0/0.json
+https://raw.githubusercontent.com/xisohi/mao/main/tvbox.json
+https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/meow.json
+http://刚刚.live/猫
+http://cdn.qiaoji8.com/tvbox.json
+https://9280.kstore.vip/newwex.json
+https://jihulab.com/ygbh1/box/-/raw/main/ys.json
+https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json
+http://www.饭太硬.top/tv
+https://tvbox.cainisi.cf

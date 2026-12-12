@@ -1,0 +1,42 @@
+# IPTV 直播源（纯链接，可直接复制）
+# 整理日期：2026-12-12
+# 用法：复制下方任一 m3u/txt 地址到播放器订阅栏
+
+## 综合 / 全球公网
+https://iptv-org.github.io/iptv/index.m3u
+https://iptv-org.github.io/iptv/countries/cn.m3u
+https://live.fanmingming.com/tv/m3u/global.m3u
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+https://raw.githubusercontent.com/youshandefeiyang/IPTV/main/main/IPTV.m3u
+https://raw.githubusercontent.com/youshandefeiyang/IPTV/main/main/bestv.m3u
+https://raw.githubusercontent.com/youshandefeiyang/IPTV/main/main/cqyx.m3u
+https://yonsm.github.io/IPTV/iptv.m3u8
+https://yonsm.github.io/IPTV/lists.txt
+
+## IPv6 / 运营商专网（需对应网络）
+https://live.fanmingming.com/tv/m3u/ipv6.m3u
+https://live.fanmingming.com/tv/m3u/itv.m3u
+https://live.fanmingming.com/tv/m3u/index.m3u
+https://raw.githubusercontent.com/whpsky/iptv/main/chinatv.m3u
+https://raw.githubusercontent.com/zhanghongguang/zhanghongguang.github.io/main/IPV6_IPTV.m3u
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u
+
+## 广播电台
+https://live.fanmingming.com/radio/m3u/index.m3u
+
+## TVBox 内置直播线路（live 段）
+https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/live.txt
+https://raw.githubusercontent.com/gaotianliuyun/gao/master/live.txt
+https://mirror.ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/live.txt
+https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/tv/live.txt
+https://raw.githubusercontent.com/liu673cn/box/main/live.txt
+https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/live.json
+http://rihou.vip:81/tv/tv.txt
+http://home.jundie.top:81/top/tvzb.txt
+
+## EPG 节目单
+https://live.fanmingming.com/e.xml
+http://epg.51zmt.top:8000/e.xml
+https://epg.112114.xyz/pp.xml
