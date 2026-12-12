@@ -1,0 +1,174 @@
+{
+  "updated": "2026-12-12",
+  "description": "IPTV 直播订阅地址，按网络环境分类。M3U 可直接导入 TiviMate/PotPlayer/VLC 等。",
+  "global": [
+    {
+      "name": "iptv-org 全球总表",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "format": "m3u",
+      "tag": ["全球"]
+    },
+    {
+      "name": "iptv-org 中国",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "format": "m3u",
+      "tag": ["中国"]
+    },
+    {
+      "name": "FanMingMing Global",
+      "url": "https://live.fanmingming.com/tv/m3u/global.m3u",
+      "format": "m3u",
+      "tag": ["国内直连", "全球"]
+    },
+    {
+      "name": "YanG-1989 Gather",
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "format": "m3u",
+      "tag": ["集合", "部分IPv6"]
+    },
+    {
+      "name": "YueChan Live",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "format": "m3u",
+      "tag": ["IPv6"]
+    },
+    {
+      "name": "肥羊 IPTV 主表",
+      "url": "https://raw.githubusercontent.com/youshandefeiyang/IPTV/main/main/IPTV.m3u",
+      "format": "m3u",
+      "tag": ["4K", "8K"]
+    },
+    {
+      "name": "肥羊 百视通",
+      "url": "https://raw.githubusercontent.com/youshandefeiyang/IPTV/main/main/bestv.m3u",
+      "format": "m3u",
+      "tag": ["百视通"]
+    },
+    {
+      "name": "肥羊 CQYX",
+      "url": "https://raw.githubusercontent.com/youshandefeiyang/IPTV/main/main/cqyx.m3u",
+      "format": "m3u",
+      "tag": ["CQYX"]
+    },
+    {
+      "name": "yonsm 公网精选",
+      "url": "https://yonsm.github.io/IPTV/iptv.m3u8",
+      "format": "m3u8",
+      "tag": ["公网"]
+    },
+    {
+      "name": "yonsm TXT",
+      "url": "https://yonsm.github.io/IPTV/lists.txt",
+      "format": "txt",
+      "tag": ["公网", "TXT"]
+    }
+  ],
+  "ipv6_carrier": [
+    {
+      "name": "FanMingMing IPv6",
+      "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
+      "format": "m3u",
+      "tag": ["纯IPv6"]
+    },
+    {
+      "name": "FanMingMing ITV",
+      "url": "https://live.fanmingming.com/tv/m3u/itv.m3u",
+      "format": "m3u",
+      "tag": ["运营商IPTV"]
+    },
+    {
+      "name": "FanMingMing 索引",
+      "url": "https://live.fanmingming.com/tv/m3u/index.m3u",
+      "format": "m3u",
+      "tag": ["索引"]
+    },
+    {
+      "name": "whpsky chinatv",
+      "url": "https://raw.githubusercontent.com/whpsky/iptv/main/chinatv.m3u",
+      "format": "m3u",
+      "tag": ["纯IPv6"]
+    },
+    {
+      "name": "ZhangHongGuang IPv6",
+      "url": "https://raw.githubusercontent.com/zhanghongguang/zhanghongguang.github.io/main/IPV6_IPTV.m3u",
+      "format": "m3u",
+      "tag": ["纯IPv6"]
+    },
+    {
+      "name": "Kimentanm aptv",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "format": "m3u",
+      "tag": ["部分IPv6"]
+    },
+    {
+      "name": "BigBigGrandG",
+      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+      "format": "m3u",
+      "tag": ["部分IPv6"]
+    }
+  ],
+  "radio": [
+    {
+      "name": "FanMingMing Radio",
+      "url": "https://live.fanmingming.com/radio/m3u/index.m3u",
+      "format": "m3u",
+      "tag": ["广播"]
+    }
+  ],
+  "tvbox_live": [
+    {
+      "name": "YuanHsing Freed live",
+      "url": "https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/live.txt",
+      "format": "txt"
+    },
+    {
+      "name": "GaoTian live",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/live.txt",
+      "format": "txt"
+    },
+    {
+      "name": "GaoTian live 镜像",
+      "url": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/live.txt",
+      "format": "txt"
+    },
+    {
+      "name": "ZhangHong TVBOXZY live",
+      "url": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/tv/live.txt",
+      "format": "txt"
+    },
+    {
+      "name": "Liu673cn live",
+      "url": "https://raw.githubusercontent.com/liu673cn/box/main/live.txt",
+      "format": "txt"
+    },
+    {
+      "name": "FongMi live.json",
+      "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/live.json",
+      "format": "json"
+    },
+    {
+      "name": "Rihou live",
+      "url": "http://rihou.vip:81/tv/tv.txt",
+      "format": "txt"
+    },
+    {
+      "name": "Jundie live",
+      "url": "http://home.jundie.top:81/top/tvzb.txt",
+      "format": "txt"
+    }
+  ],
+  "epg": [
+    {
+      "name": "FanMingMing EPG",
+      "url": "https://live.fanmingming.com/e.xml"
+    },
+    {
+      "name": "51zmt EPG",
+      "url": "http://epg.51zmt.top:8000/e.xml"
+    },
+    {
+      "name": "112114 EPG",
+      "url": "https://epg.112114.xyz/pp.xml"
+    }
+  ]
+}
