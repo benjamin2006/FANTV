@@ -1,4 +1,4 @@
-# TV / IPTV 接口源@用清单
+# TV / IPTV 接口源自用清单
 
 > 整理日期：2026-12-12
 > 用途：把订阅地址直接复制到 TVBox / OK影视 / TiviMate / PotPlayer / VLC 等客户端使用。
